@@ -6,3 +6,6 @@ Creating a football-keeper ar game
 - Extract the null check so a truncated input is rejected rather than silently accepted.
 - Document the timing guard so the error survives the round trip instead of being flattened.
 - Land the file watcher so the message is written once and read by everyone.
+
+### 2026-05-19
+- Refactor the health endpoint so the narrow case stops going through the wide path.
