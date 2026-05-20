@@ -9,3 +9,6 @@ Creating a football-keeper ar game
 
 ### 2026-05-19
 - Refactor the health endpoint so the narrow case stops going through the wide path.
+
+### 2026-05-20
+- Fix the pagination cursor so the cost is paid once instead of once per page.
