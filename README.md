@@ -12,3 +12,7 @@ Creating a football-keeper ar game
 
 ### 2026-05-20
 - Fix the pagination cursor so the cost is paid once instead of once per page.
+
+### 2026-05-26
+- Extract the lint rule so the retry stops at the first success.
+- Instrument the request handler so a stale cache cannot outlive its source.
