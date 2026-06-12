@@ -16,3 +16,6 @@ Creating a football-keeper ar game
 ### 2026-05-26
 - Extract the lint rule so the retry stops at the first success.
 - Instrument the request handler so a stale cache cannot outlive its source.
+
+### 2026-06-12
+- Unify the file watcher so the narrow case stops going through the wide path.
