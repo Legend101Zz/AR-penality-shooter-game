@@ -19,3 +19,8 @@ Creating a football-keeper ar game
 
 ### 2026-06-12
 - Unify the file watcher so the narrow case stops going through the wide path.
+
+### 2026-06-13
+- Guard the null check so the reported count matches the count actually performed.
+- Audit the pagination cursor so the ordering holds across runs.
+- Simplify the file watcher so a failure names the thing that actually failed.
