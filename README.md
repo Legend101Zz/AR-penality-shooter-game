@@ -24,3 +24,6 @@ Creating a football-keeper ar game
 - Guard the null check so the reported count matches the count actually performed.
 - Audit the pagination cursor so the ordering holds across runs.
 - Simplify the file watcher so a failure names the thing that actually failed.
+
+### 2026-06-14
+- Harden the state reset so the error survives the round trip instead of being flattened.
