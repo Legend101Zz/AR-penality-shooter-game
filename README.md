@@ -27,3 +27,7 @@ Creating a football-keeper ar game
 
 ### 2026-06-14
 - Harden the state reset so the error survives the round trip instead of being flattened.
+
+### 2026-06-15
+- Land the read path so the slow path is only taken when it is needed.
+- Guard the graceful shutdown so the two paths can no longer disagree.
